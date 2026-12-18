@@ -985,5 +985,27 @@ section p {
         font-size: clamp(2.2rem, 9vw, 3.5rem);
     }
 }
+/* ===== SIDEBAR SCROLL FIX ===== */
 
+.sidebar {
+    overflow-y: auto;
+}
+
+.sidebar-nav {
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--cyan) transparent;
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        overflow: visible;
+    }
+
+    .sidebar-nav {
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+}
 
