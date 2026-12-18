@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,11 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Career E-Portfolio | Application Security</title>
+    <meta name="description" content="Personal career e-portfolio of a Computer Network Security student aspiring to become an Application Security Engineer.">
+
+    <title>My Portfolio | Application Security</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -19,7 +23,10 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#home" class="logo">My Portfolio<span>.</span></a>
+
+            <a href="#home" class="logo">
+                A<span>.</span>
+            </a>
 
             <div class="nav-links">
                 <a href="#home">Home</a>
@@ -31,11 +38,14 @@
                 <a href="#reflection">Reflection</a>
                 <a href="#evidence">Projects</a>
             </div>
+
         </div>
     </nav>
 
+
     <!-- Hero Section -->
     <section class="hero" id="home">
+
         <div class="hero-content">
 
             <p class="hero-tag">COMPUTER NETWORK SECURITY</p>
@@ -47,7 +57,7 @@
 
             <h2>Aspiring Application Security Engineer</h2>
 
-            <p>
+            <p class="hero-description">
                 I am a Computer Network Security student interested in
                 application development, cybersecurity, and secure system design.
                 I aim to combine my technical and security knowledge to build
@@ -55,25 +65,48 @@
             </p>
 
             <div class="hero-buttons">
+
                 <a href="#about" class="btn btn-primary">
                     Explore My Portfolio
+                    <span>↗</span>
                 </a>
 
                 <a href="#career" class="btn btn-secondary">
                     Career Direction
                 </a>
+
+            </div>
+
+            <div class="hero-footer">
+                <span>WEB DEVELOPMENT</span>
+                <span>APPLICATION SECURITY</span>
+                <span>CYBERSECURITY</span>
             </div>
 
         </div>
+
+        <div class="hero-decoration">
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-orbit orbit-three"></div>
+            <div class="hero-center">
+                <span>&lt;/&gt;</span>
+            </div>
+        </div>
+
     </section>
+
 
     <!-- About Me -->
     <section id="about" class="section">
 
         <div class="section-heading">
-            <p class="section-tag">GET TO KNOW ME</p>
-            <h2>About Me</h2>
-            <p>A little introduction to my academic background and interests.</p>
+            <p class="section-tag">01 / GET TO KNOW ME</p>
+            <h2>About Me<span>.</span></h2>
+            <p>
+                A little introduction to my academic background,
+                interests and career aspirations.
+            </p>
         </div>
 
         <div class="about-content">
@@ -111,20 +144,32 @@
 
             <div class="about-cards">
 
-                <div class="card">
+                <div class="card about-card">
+                    <div class="card-icon">01</div>
+
                     <h3>Application Development</h3>
+
                     <p>
                         Interested in developing web applications and
                         understanding their functionality.
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card about-card">
+                    <div class="card-icon">02</div>
+
                     <h3>Cybersecurity</h3>
+
                     <p>
                         Interested in application security, authentication,
                         access control and security monitoring.
                     </p>
+                </div>
+
+                <div class="about-highlight">
+                    <p>MY CAREER DIRECTION</p>
+                    <h3>Application Security</h3>
+                    <span>Development + Security</span>
                 </div>
 
             </div>
@@ -133,12 +178,13 @@
 
     </section>
 
+
     <!-- Education and Experience -->
-    <section id="education" class="section">
+    <section id="education" class="section section-alt">
 
         <div class="section-heading">
-            <p class="section-tag">MY BACKGROUND</p>
-            <h2>Education &amp; Experience</h2>
+            <p class="section-tag">02 / MY BACKGROUND</p>
+            <h2>Education &amp; Experience<span>.</span></h2>
             <p>
                 My academic journey and practical exposure
                 throughout my studies.
@@ -147,50 +193,85 @@
 
         <div class="education-grid">
 
-            <div class="card">
-                <p class="section-tag">CURRENT STUDIES</p>
+            <div class="card education-card">
+
+                <p class="card-label">CURRENT STUDIES</p>
+
+                <div class="timeline-dot"></div>
 
                 <h3>Bachelor of Computer Science</h3>
 
-                <p><strong>Computer Network Security</strong></p>
+                <p class="education-field">
+                    Computer Network Security
+                </p>
 
-                <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
-
-                <p>Currently pursuing undergraduate studies.</p>
+                <p class="education-place">
+                    Universiti Sultan Zainal Abidin (UniSZA)
+                </p>
 
                 <p>
-                    Focus: Computer networking, cybersecurity,
-                    application security and software development.
+                    Currently pursuing undergraduate studies.
                 </p>
+
+                <div class="card-divider"></div>
+
+                <p class="small-heading">AREAS OF FOCUS</p>
+
+                <div class="tag-list">
+                    <span>Computer Networking</span>
+                    <span>Cybersecurity</span>
+                    <span>Application Security</span>
+                    <span>Software Development</span>
+                </div>
+
             </div>
 
-            <div class="card">
-                <p class="section-tag">PREVIOUS EDUCATION</p>
+
+            <div class="card education-card">
+
+                <p class="card-label">PREVIOUS EDUCATION</p>
+
+                <div class="timeline-dot"></div>
 
                 <h3>Diploma in Computer Science</h3>
 
-                <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
+                <p class="education-place">
+                    Universiti Sultan Zainal Abidin (UniSZA)
+                </p>
 
                 <p>August 2022 – April 2025</p>
 
-                <p><strong>CGPA: 3.60</strong></p>
+                <div class="cgpa-display">
+                    <span>CGPA</span>
+                    <strong>3.60</strong>
+                </div>
+
+                <div class="card-divider"></div>
+
+                <p class="small-heading">RELATED COURSEWORK</p>
 
                 <p>
-                    Related coursework: Web Development, Database
-                    Management, System Analysis and Design,
-                    Data Structures and Algorithms, and
+                    Web Development, Database Management, System Analysis
+                    and Design, Data Structures and Algorithms, and
                     Mobile Application Development.
                 </p>
+
             </div>
 
-            <div class="card">
-                <p class="section-tag">INTERNSHIP EXPERIENCE</p>
+
+            <div class="card education-card">
+
+                <p class="card-label">INTERNSHIP EXPERIENCE</p>
+
+                <div class="timeline-dot"></div>
 
                 <h3>Jabatan Pendidikan Negeri Terengganu</h3>
 
-                <p>Kuala Terengganu</p>
+                <p class="education-place">Kuala Terengganu</p>
 
                 <p>October 2024 – March 2025</p>
+
+                <div class="card-divider"></div>
 
                 <p>
                     Assisted with visitor engagement and daily
@@ -203,19 +284,21 @@
                     development through a correspondence management
                     system project.
                 </p>
+
             </div>
 
         </div>
 
     </section>
 
+
     <!-- Career Exploration -->
     <section id="career" class="section">
 
         <div class="section-heading">
-            <p class="section-tag">CAREER PATHWAYS</p>
+            <p class="section-tag">03 / CAREER PATHWAYS</p>
 
-            <h2>Career Exploration</h2>
+            <h2>Career Exploration<span>.</span></h2>
 
             <p>
                 Exploring career opportunities in the field of
@@ -223,12 +306,17 @@
             </p>
         </div>
 
+
         <div class="career-grid">
 
             <!-- Career 1 -->
-            <div class="card">
+            <div class="card career-card featured-career">
 
-                <h3>01. Application Security Engineer</h3>
+                <div class="career-number">01</div>
+
+                <p class="card-label">PRIMARY CAREER INTEREST</p>
+
+                <h3>Application Security Engineer</h3>
 
                 <p>
                     Focuses on identifying and preventing security
@@ -261,10 +349,15 @@
 
             </div>
 
-            <!-- Career 2 -->
-            <div class="card">
 
-                <h3>02. SOC Analyst</h3>
+            <!-- Career 2 -->
+            <div class="card career-card">
+
+                <div class="career-number">02</div>
+
+                <p class="card-label">ALTERNATIVE CAREER PATH</p>
+
+                <h3>SOC Analyst</h3>
 
                 <p>
                     Monitors an organisation's systems and networks
@@ -297,10 +390,15 @@
 
             </div>
 
-            <!-- Career 3 -->
-            <div class="card">
 
-                <h3>03. DevSecOps Engineer</h3>
+            <!-- Career 3 -->
+            <div class="card career-card">
+
+                <div class="career-number">03</div>
+
+                <p class="card-label">ALTERNATIVE CAREER PATH</p>
+
+                <h3>DevSecOps Engineer</h3>
 
                 <p>
                     Integrates security practices into software development
@@ -335,8 +433,11 @@
 
         </div>
 
+
         <!-- My Career Interest -->
         <div class="career-interest">
+
+            <p class="section-tag">MY FIRST CHOICE</p>
 
             <h3>My Career Interest</h3>
 
@@ -349,6 +450,7 @@
             </p>
 
         </div>
+
 
         <!-- Future Career Prospects -->
         <div class="career-interest">
@@ -382,6 +484,7 @@
 
         </div>
 
+
         <!-- Why I Choose This Career -->
         <div class="career-interest">
 
@@ -414,13 +517,14 @@
 
     </section>
 
+
     <!-- Skills -->
-    <section id="skills" class="section">
+    <section id="skills" class="section section-alt">
 
         <div class="section-heading">
-            <p class="section-tag">MY CAPABILITIES</p>
+            <p class="section-tag">04 / MY CAPABILITIES</p>
 
-            <h2>Skills &amp; Competencies</h2>
+            <h2>Skills &amp; Competencies<span>.</span></h2>
 
             <p>
                 Skills developed through academic learning,
@@ -428,9 +532,11 @@
             </p>
         </div>
 
+
         <div class="skills-grid">
 
-            <div class="card">
+            <div class="card skill-card">
+                <div class="skill-icon">&lt;/&gt;</div>
 
                 <h3>Technical Skills</h3>
 
@@ -447,7 +553,9 @@
 
             </div>
 
-            <div class="card">
+
+            <div class="card skill-card">
+                <div class="skill-icon">⌘</div>
 
                 <h3>Cybersecurity Knowledge</h3>
 
@@ -462,7 +570,9 @@
 
             </div>
 
-            <div class="card">
+
+            <div class="card skill-card">
+                <div class="skill-icon">✦</div>
 
                 <h3>Transferable Skills</h3>
 
@@ -478,7 +588,9 @@
 
             </div>
 
-            <div class="card">
+
+            <div class="card skill-card improvement-card">
+                <div class="skill-icon">↗</div>
 
                 <h3>Areas for Improvement</h3>
 
@@ -497,14 +609,15 @@
 
     </section>
 
+
     <!-- Career Development -->
     <section id="development" class="section">
 
         <div class="section-heading">
 
-            <p class="section-tag">MY NEXT STEPS</p>
+            <p class="section-tag">05 / MY NEXT STEPS</p>
 
-            <h2>Career Development Plan</h2>
+            <h2>Career Development Plan<span>.</span></h2>
 
             <p>
                 A structured plan to strengthen my technical knowledge
@@ -513,11 +626,12 @@
 
         </div>
 
+
         <div class="development-grid">
 
-            <div class="card">
+            <div class="card development-card">
 
-                <p class="section-tag">SHORT TERM</p>
+                <p class="card-label">SHORT TERM</p>
 
                 <h3>0–6 Months</h3>
 
@@ -528,18 +642,20 @@
                     <li>Improve my understanding of secure coding practices.</li>
                 </ul>
 
-                <h4>Expected Evidence</h4>
-
-                <p>
-                    Course completion badge, learning notes and
-                    updated portfolio.
-                </p>
+                <div class="expected-evidence">
+                    <h4>Expected Evidence</h4>
+                    <p>
+                        Course completion badge, learning notes and
+                        updated portfolio.
+                    </p>
+                </div>
 
             </div>
 
-            <div class="card">
 
-                <p class="section-tag">MEDIUM TERM</p>
+            <div class="card development-card">
+
+                <p class="card-label">MEDIUM TERM</p>
 
                 <h3>6–12 Months</h3>
 
@@ -550,18 +666,20 @@
                     <li>Apply security improvements to academic projects.</li>
                 </ul>
 
-                <h4>Expected Evidence</h4>
-
-                <p>
-                    Practical lab reports, project documentation
-                    and security testing results.
-                </p>
+                <div class="expected-evidence">
+                    <h4>Expected Evidence</h4>
+                    <p>
+                        Practical lab reports, project documentation
+                        and security testing results.
+                    </p>
+                </div>
 
             </div>
 
-            <div class="card">
 
-                <p class="section-tag">LONG TERM</p>
+            <div class="card development-card">
+
+                <p class="card-label">LONG TERM</p>
 
                 <h3>1–3 Years</h3>
 
@@ -572,12 +690,13 @@
                     <li>Consider relevant professional certifications when appropriate.</li>
                 </ul>
 
-                <h4>Expected Evidence</h4>
-
-                <p>
-                    Internship experience, project portfolio,
-                    professional development records and relevant credentials.
-                </p>
+                <div class="expected-evidence">
+                    <h4>Expected Evidence</h4>
+                    <p>
+                        Internship experience, project portfolio,
+                        professional development records and relevant credentials.
+                    </p>
+                </div>
 
             </div>
 
@@ -585,14 +704,15 @@
 
     </section>
 
+
     <!-- Reflection -->
-    <section id="reflection" class="section">
+    <section id="reflection" class="section section-alt">
 
         <div class="section-heading">
 
-            <p class="section-tag">MY JOURNEY</p>
+            <p class="section-tag">06 / MY JOURNEY</p>
 
-            <h2>Personal Reflection</h2>
+            <h2>Personal Reflection<span>.</span></h2>
 
             <p>
                 Reflecting on my learning, career interests and future goals.
@@ -600,8 +720,396 @@
 
         </div>
 
-        <div class="reflection-content card">
 
-            <div>
+        <div class="reflection-content">
+
+            <div class="reflection-main">
+
+                <p class="card-label">PERSONAL DEVELOPMENT</p>
+
                 <h3>What Have I Learned About Myself?</h3>
+
                 <p>
+                    Through my academic journey, I have realised that
+                    I enjoy working with both application development
+                    and cybersecurity. I am interested in understanding
+                    how systems are developed and how security can
+                    be included to protect them.
+                </p>
+
+                <p>
+                    My experience in developing web-based projects
+                    has helped me improve my programming, database
+                    management and problem-solving skills. At the same
+                    time, networking and cybersecurity-related coursework
+                    have encouraged me to explore the security aspects
+                    of digital systems.
+                </p>
+
+            </div>
+
+
+            <div class="reflection-main">
+
+                <p class="card-label">LEARNING EXPERIENCE</p>
+
+                <h3>Challenges and Areas to Improve</h3>
+
+                <p>
+                    One of my challenges is gaining deeper practical
+                    experience in identifying and testing application
+                    vulnerabilities. Although I have been exposed to
+                    authentication, access control and web development,
+                    I recognise that there is still much to learn about
+                    secure coding and security testing.
+                </p>
+
+                <p>
+                    I plan to improve by practising in legal learning
+                    environments, exploring security tools and
+                    continuously strengthening my technical knowledge.
+                </p>
+
+            </div>
+
+
+            <div class="reflection-main">
+
+                <p class="card-label">LOOKING AHEAD</p>
+
+                <h3>My Future Aspirations</h3>
+
+                <p>
+                    This career exploration has helped me understand
+                    the skills and knowledge required for my preferred
+                    career. It has also given me a clearer direction
+                    for my future learning and professional development.
+                </p>
+
+                <p>
+                    I hope to gain more practical experience and
+                    gradually develop the competencies needed to
+                    become an Application Security Engineer.
+                </p>
+
+            </div>
+
+            <div class="reflection-quote">
+                <span>“</span>
+                <p>
+                    My goal is not only to build applications,
+                    but also to understand how to make them safer.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects and Supporting Evidence -->
+    <section id="evidence" class="section">
+
+        <div class="section-heading">
+
+            <p class="section-tag">07 / MY WORK</p>
+
+            <h2>Projects &amp; Supporting Evidence<span>.</span></h2>
+
+            <p>
+                A selection of academic projects and practical work
+                that demonstrate my learning and technical interests.
+            </p>
+
+        </div>
+
+
+        <div class="evidence-grid">
+
+            <!-- CodeGrader -->
+            <div class="card project-card">
+
+                <div class="project-top">
+                    <span class="project-category">WEB APPLICATION DEVELOPMENT</span>
+                    <span class="project-number">01</span>
+                </div>
+
+                <div class="project-visual project-visual-one">
+                    <span>&lt;/&gt;</span>
+                    <p>CodeGrader</p>
+                </div>
+
+                <h3>CodeGrader – Programming Assignment System</h3>
+
+                <p>
+                    A diploma final-year project developed to support
+                    programming assignment management between lecturers
+                    and students.
+                </p>
+
+                <h4>Key Features</h4>
+
+                <ul>
+                    <li>Lecturer and student account access.</li>
+                    <li>Assignment creation and management.</li>
+                    <li>Student submission and re-submission.</li>
+                    <li>Submission history and grading.</li>
+                    <li>Lecturer feedback and assignment deadlines.</li>
+                </ul>
+
+                <div class="project-tags">
+                    <span>Laravel</span>
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+
+            <!-- SPI e-Docs -->
+            <div class="card project-card">
+
+                <div class="project-top">
+                    <span class="project-category">APPLICATION SECURITY</span>
+                    <span class="project-number">02</span>
+                </div>
+
+                <div class="project-visual project-visual-two">
+                    <span>◈</span>
+                    <p>SPI e-Docs</p>
+                </div>
+
+                <h3>SPI e-Docs – Zero-Trust Access Control Framework</h3>
+
+                <p>
+                    A degree final-year project focusing on authentication
+                    for a web-based correspondence management system.
+                </p>
+
+                <h4>Key Components</h4>
+
+                <ul>
+                    <li>Passkey-based multi-factor authentication.</li>
+                    <li>Role-Based Access Control (RBAC).</li>
+                    <li>Authentication and access verification.</li>
+                    <li>Web-based correspondence management.</li>
+                </ul>
+
+                <div class="project-tags">
+                    <span>Laravel</span>
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>Passkeys</span>
+                    <span>RBAC</span>
+                </div>
+
+            </div>
+
+
+            <!-- MANET -->
+            <div class="card project-card">
+
+                <div class="project-top">
+                    <span class="project-category">NETWORK SIMULATION</span>
+                    <span class="project-number">03</span>
+                </div>
+
+                <div class="project-visual project-visual-three">
+                    <span>◎</span>
+                    <p>MANET Simulation</p>
+                </div>
+
+                <h3>Performance Comparison of AODV and DSR in MANET</h3>
+
+                <p>
+                    A network simulation project comparing the performance
+                    of two routing protocols in a Mobile Ad Hoc Network.
+                </p>
+
+                <h4>Evaluation Metrics</h4>
+
+                <ul>
+                    <li>Packet Delivery Ratio (PDR).</li>
+                    <li>Throughput.</li>
+                    <li>Average end-to-end delay.</li>
+                    <li>Routing overhead.</li>
+                </ul>
+
+                <div class="project-tags">
+                    <span>OMNeT++</span>
+                    <span>INETMANET</span>
+                    <span>AODV</span>
+                    <span>DSR</span>
+                </div>
+
+            </div>
+
+
+            <!-- Internship Project -->
+            <div class="card project-card">
+
+                <div class="project-top">
+                    <span class="project-category">INDEPENDENT PROJECT</span>
+                    <span class="project-number">04</span>
+                </div>
+
+                <div class="project-visual project-visual-four">
+                    <span>▤</span>
+                    <p>Correspondence System</p>
+                </div>
+
+                <h3>Web-Based Correspondence Management System</h3>
+
+                <p>
+                    An independently explored web application project
+                    related to correspondence management, developed
+                    following an informal discussion about a departmental need.
+                </p>
+
+                <h4>Project Focus</h4>
+
+                <ul>
+                    <li>Web-based correspondence management.</li>
+                    <li>Exploration of digital record management.</li>
+                    <li>Application development and database concepts.</li>
+                </ul>
+
+                <div class="project-tags">
+                    <span>Web Development</span>
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="evidence-note">
+            Project descriptions reflect academic and independent learning
+            experiences. Supporting screenshots and documentation can be
+            added where available.
+        </p>
+
+    </section>
+
+
+    <!-- References -->
+    <section id="references" class="section section-alt">
+
+        <div class="section-heading">
+
+            <p class="section-tag">08 / INFORMATION SOURCES</p>
+
+            <h2>References<span>.</span></h2>
+
+            <p>
+                Selected references used to support my career exploration
+                and understanding of application security.
+            </p>
+
+        </div>
+
+
+        <div class="references-list">
+
+            <div class="reference-item">
+                <span class="reference-number">01</span>
+
+                <div>
+                    <h3>OWASP Foundation</h3>
+
+                    <p>
+                        OWASP Top 10:2025 – A standard awareness document
+                        for web application security.
+                    </p>
+
+                    <a href="https://owasp.org/www-project-top-ten/"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit OWASP Top 10 ↗
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="reference-item">
+                <span class="reference-number">02</span>
+
+                <div>
+                    <h3>National Institute of Standards and Technology</h3>
+
+                    <p>
+                        NICE Framework Resource Center – Occupations,
+                        Jobs and Work Roles.
+                    </p>
+
+                    <a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/occupations-jobs-and-work-roles"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit NICE Framework ↗
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="reference-item">
+                <span class="reference-number">03</span>
+
+                <div>
+                    <h3>U.S. Bureau of Labor Statistics</h3>
+
+                    <p>
+                        Occupational Outlook Handbook – Information
+                        Security Analysts.
+                    </p>
+
+                    <a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Occupational Outlook Handbook ↗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="reference-note">
+            Note: The U.S. employment outlook is provided as general
+            industry context and does not represent a Malaysia-specific
+            forecast for Application Security Engineers.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#home" class="footer-logo">A<span>.</span></a>
+
+            <p>
+                Building knowledge. Developing skills.
+                Working towards a more secure digital future.
+            </p>
+
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#career">Career</a>
+                <a href="#evidence">Projects</a>
+                <a href="#references">References</a>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <p class="copyright">
+                © 2026 My Career E-Portfolio. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
