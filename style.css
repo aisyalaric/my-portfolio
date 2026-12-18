@@ -656,3 +656,129 @@ html {
     }
 }
 
+/* ===== CAREER ROADMAP TIMELINE ===== */
+
+.roadmap {
+    position: relative;
+    margin-top: 35px;
+    padding-left: 25px;
+}
+
+.roadmap::before {
+    content: "";
+    position: absolute;
+    left: 45px;
+    top: 25px;
+    bottom: 25px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        var(--cyan),
+        var(--green),
+        transparent
+    );
+}
+
+.roadmap-item {
+    position: relative;
+    display: flex;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.roadmap-marker {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--cyan);
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--cyan);
+    font-family: 'Space Mono', monospace;
+    font-size: .75rem;
+}
+
+.roadmap-content {
+    flex: 1;
+    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: .25s ease;
+}
+
+.roadmap-content:hover {
+    border-color: var(--cyan);
+    transform: translateX(5px);
+}
+
+.roadmap-period {
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: .7rem;
+    letter-spacing: 1px;
+}
+
+.roadmap-content h3 {
+    margin: 12px 0;
+    color: var(--white);
+}
+
+.roadmap-content p,
+.roadmap-content li {
+    color: var(--muted);
+    font-size: .85rem;
+    line-height: 1.8;
+}
+
+.roadmap-content ul {
+    padding-left: 20px;
+    margin: 18px 0;
+}
+
+.roadmap-content li {
+    margin-bottom: 7px;
+}
+
+.roadmap-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.roadmap-tags span {
+    padding: 6px 10px;
+    border: 1px solid rgba(94, 230, 174, .25);
+    border-radius: 5px;
+    color: var(--green);
+    font-size: .7rem;
+}
+
+@media (max-width: 600px) {
+    .roadmap {
+        padding-left: 0;
+    }
+
+    .roadmap::before {
+        left: 20px;
+    }
+
+    .roadmap-item {
+        gap: 12px;
+    }
+
+    .roadmap-marker {
+        width: 40px;
+        height: 40px;
+    }
+
+    .roadmap-content {
+        padding: 18px;
+    }
+}
+
