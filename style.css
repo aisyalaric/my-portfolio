@@ -793,3 +793,62 @@ html {
     letter-spacing: 1px;
 }
 
+/* ===== REFERENCES SECTION ===== */
+
+.reference-group {
+    margin-top: 30px;
+}
+
+.reference-group h3 {
+    color: var(--cyan);
+    font-family: 'Space Mono', monospace;
+    font-size: .85rem;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.reference-item {
+    padding: 20px;
+    margin-bottom: 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: .25s ease;
+}
+
+.reference-item:hover {
+    border-color: var(--cyan);
+    transform: translateX(4px);
+}
+
+.reference-type {
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: .65rem;
+    letter-spacing: 1px;
+}
+
+.reference-item h4 {
+    color: var(--white);
+    margin: 10px 0;
+}
+
+.reference-item p {
+    color: var(--muted);
+    font-size: .83rem;
+    line-height: 1.7;
+}
+
+.reference-item a {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--cyan);
+    font-size: .8rem;
+    text-decoration: none;
+}
+
+.reference-item a:hover {
+    color: var(--green);
+}
+
+
