@@ -851,4 +851,59 @@ html {
     color: var(--green);
 }
 
+/* ===== FINAL LAYOUT FIXES ===== */
+
+/* Remove the old header decorative text */
+.hero::before {
+    content: none;
+}
+
+/* Remove browser default spacing */
+body {
+    margin: 0;
+}
+
+/* Correct sidebar navigation */
+.sidebar-nav {
+    position: static;
+    top: auto;
+    z-index: auto;
+    width: 100%;
+    padding: 0;
+    gap: 7px;
+    background: transparent;
+    backdrop-filter: none;
+    border: none;
+    overflow-x: visible;
+    flex-wrap: nowrap;
+}
+
+.sidebar-nav a {
+    border-radius: 8px;
+}
+
+/* Fix evidence card spacing */
+.evidence-card {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Ensure the evidence preview image fits its container */
+.evidence-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Correct sidebar on smaller screens */
+@media (max-width: 800px) {
+    .sidebar-nav {
+        position: static;
+        width: 100%;
+        padding: 15px 0 5px;
+        overflow-x: auto;
+    }
+}
+
 
