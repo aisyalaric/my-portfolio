@@ -938,4 +938,52 @@ body {
     }
 }
 
+/* ===== FINAL POLISH ===== */
+
+/* Improve project card consistency */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-card .project-tech {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Improve content spacing */
+.skills-comparison {
+    margin-bottom: 20px;
+}
+
+.skills-comparison p {
+    margin-bottom: 15px;
+}
+
+/* Prevent long tables from breaking layout */
+.table-wrapper {
+    max-width: 100%;
+}
+
+/* Better reading experience */
+section p {
+    line-height: 1.85;
+}
+
+/* Improve mobile project layout */
+@media (max-width: 800px) {
+    main {
+        width: 90%;
+    }
+
+    .project-card {
+        height: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.2rem, 9vw, 3.5rem);
+    }
+}
+
 
